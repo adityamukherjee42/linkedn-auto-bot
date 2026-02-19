@@ -1,0 +1,23 @@
+ollama:
+  host: "http://localhost:11434"
+  reasoning_model: "gpt-oss:20b-cloud"
+  vision_model: "llama3.2-vision"
+  embedding_model: "nomic-embed-text"
+
+linkedin:
+  profile_url: "https://www.linkedin.com/in/aditya-mukherjee-817a17190/"
+  cookie_file: null  # path to cookies JSON file, or null for credential login
+
+selenium:
+  headless: false
+  implicit_wait: 10
+  human_delay_min: 1.0
+  human_delay_max: 3.5
+
+faiss:
+  index_dir: "data/faiss_indexes"
+  career_index_name: "career_data"
+  tips_index_name: "tips"
+
+# Tip source URLs for LinkedIn profile optimization advice
+tip_sources: []

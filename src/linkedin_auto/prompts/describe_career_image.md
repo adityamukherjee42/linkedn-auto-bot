@@ -1,0 +1,1 @@
+Describe the career-relevant information in this image. Extract: job titles, company names, dates, skills, certifications, achievements, education details, and any other professional information. Be specific and structured.

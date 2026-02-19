@@ -1,0 +1,52 @@
+[build-system]
+requires = ["setuptools>=70.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "linkedin-auto"
+version = "0.1.0"
+description = "Automated LinkedIn profile updater using local LLMs and FAISS"
+requires-python = ">=3.11"
+dependencies = [
+    # LLM
+    "ollama>=0.4",
+
+    # Vector Store
+    "faiss-cpu>=1.8",
+
+    # PDF Parsing
+    "pymupdf>=1.24",
+    "pymupdf4llm>=0.0.10",
+
+    # Browser Automation & Web Scraping
+    "playwright>=1.45",
+    "beautifulsoup4>=4.12",
+    "lxml>=5.0",
+
+    # Data Models & Config
+    "pydantic>=2.5",
+    "pyyaml>=6.0",
+    "python-dotenv>=1.0",
+
+    # CLI & Display
+    "click>=8.1",
+    "rich>=13.0",
+
+    # Utilities
+    "numpy>=1.26",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+    "pytest-cov>=5.0",
+    "pytest-mock>=3.12",
+    "ruff>=0.4",
+    "mypy>=1.10",
+]
+
+[project.scripts]
+linkedin-auto = "linkedin_auto.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
